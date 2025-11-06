@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feedbacks xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="feedbacks.xsd">
+
+    <feedback>
+        <name>Demo User</name>
+        <email>demo@example.com</email>
+        <subject>Sample Subject</subject>
+        <comment>This is a sample feedback entry.</comment>
+        <rating>5</rating>
+    </feedback>
+
+</feedbacks>
